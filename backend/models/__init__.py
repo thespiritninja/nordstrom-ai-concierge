@@ -3,6 +3,7 @@ from .customer import Customer, CustomerPreference
 from .product import Product, ProductVariant, Inventory
 from .cart import Cart, CartItem
 from .order import Order, OrderItem
+from .product_embedding import ProductEmbedding
 
 __all__ = [
     "Base",
@@ -15,4 +16,5 @@ __all__ = [
     "CartItem",
     "Order",
     "OrderItem",
+    "ProductEmbedding",
 ]
